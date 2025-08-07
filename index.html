@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Web Page</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home"><!--makes logo go to home when you click it -->
+                    <h1>Namatovu Christine</h1>
+                </a>
+
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+           
+        </div>
+    </nav>
+    <section id="home">
+        <div class="container1">
+            <div class="intro">
+                <h1>Welcome to My Portfolio</h1>
+                <p>I'm a professional web developer with a passion for creating beautiful and functional websites.</p>
+                <a href="#projects" class="btn">View My Work</a> 
+            </div>
+            
+
+            <div class="img1">
+                <img src="Images/Profile pic.jpeg" alt="profile-pic" class="profile-pic">
+            </div>
+
+        </div>
+
+        
+
+        
+    </section>
+
+    <section id="about">
+        <div class="container2">
+
+            <div class="about-me">
+                <h2>About Me</h2>
+                <p>Self-motivated tech enthusiast with a background in Science and recent training in front-end web development. Passionate about solving real-world problems through technology and eager to contribute to dynamic teams in tech and design.
+                </p>
+            </div>
+        
+            <div class="skills">
+                <h2> My Skills</h2>
+                <ul>
+                    <li>Web Technologies; HTML, CSS, JavaScript</li>
+                    <li>CMS Platforms; WordPress, Webflow</li>
+                    <li>E-commerce tools; WooCommerce</li>
+                    <li>Version Control; Github</li>
+                    <li>Other skills;Wireframing, Human-Centered Design</li>
+                    <li>Soft skills; Teamwork, Communication, Leadership</li>
+                    
+                </ul>
+            
+                
+                <a href="#contact"> Get in Touch</a>
+                
+            </div>
+        </div>
+    </section>
+    
+        
+    <section id="projects">
+        <div class="container3">
+            <h2>My Work</h2>
+            <div class="project">
+
+                <div class="project1">
+                    <div class="para1">
+                        <h3>R-Four Fitness Center</h3>
+                        <p>Rensponsive website for a fitness center, gym and spa built with HTML and CSS.</p>
+                        <a href="https://682e19d92ee7d09fdefec049--admirable-axolotl-ad2b76.netlify.app/gallery" target="_blank">View Project</a>
+                    </div>
+                    
+                    <img src="Images/gym.png" alt="project1" class="project-pic1">
+                    
+                </div>
+
+                <div class="project1">
+                    <img src="Images/bluebird9.png" alt="project2" class="project-pic1">
+
+                    <div class="para1">
+                        <h3>Bluebird9 Perfume Store</h3>
+                        <p>Online perfume store built with WooCommerce and Elementor</p>
+                        <a href="https://dev-bluebird9.pantheonsite.io/" target="_blank">View Project</a>
+                    </div> 
+
+                    
+                   
+                </div>
+
+                <div class="project1">
+                    <div class="para1">
+                        <h3>Motivational Tracker</h3>
+                        <p>Designed a motivational tracker web application with HTML5, CSS5, and JavaScript</p>
+                        <a href="https://timely-clafoutis-a42457.netlify.app/" target="_blank">View Project</a>
+                    </div>
+
+                    <img src="Images/Motivational-tracker.png" alt="project3" class="project-pic1">
+                    
+                </div>
+
+                <div class="project1">
+                    <img src="Images/Study-tracker.png" alt="project4" class="project-pic1">
+
+                    <div class="para1">
+                        <h3>Learning Journal</h3>
+                        <p>Online learning journal built with HTML, CSS, and JavaScript</p>
+                        <a href="https://musical-haupia-f7ab6b.netlify.app/" target="_blank">View Project</a>
+                    </div> 
+
+                    
+                   
+                </div>
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+
+        <div class="container4">
+            <h2>Contact Me</h2>
+            <p>If you have any questions or would like to work together, feel free to reach out!</p>
+
+            <div class="contact-form">
+                <form action="https://formspree.io/f/movdpaok" method="POST">
+                    <!--hidden fields for formspree-->
+                    <input type="hidden" name="_next" value="thank-you.html">
+                    <input type="hidden" name="_subject" value="New message from your website!">
+                    <input type="hidden" name="_autoresponse" value="Thank you for reaching out. I’ll get back to you soon.">
+                    <!--visible fields to user-->
+                    <input type="text" id="name" name="name" placeholder="Your Name" required><br>
+                    <input type="email"  id="email" name="email" placeholder="Email Address" required><br>
+                    <textarea name="message" rows="5" id="message" placeholder="Your Message" required></textarea><br>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="container5">
+           
+            <div class="socials">
+                <a href="https://www.facebook.com/profile.php?id=100008502437402&mibextid=ZbWKwL"><i class="fa fa-facebook"></i></a>
+                <a href="https://x.com/KristinaRosella?t=hyQXfb4ZAX1fccMGpCZesA&s=09"><i class="fa fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/namatovu-christine-129776357?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa fa-linkedin"></i></a>
+            </div>
+             <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+</html>
